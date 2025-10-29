@@ -10,7 +10,9 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "body-parser": "^2.2.0",
     "express": "^5.1.0",
+    "express-xml-bodyparser": "^0.4.1",
     "js2xmlparser": "^5.0.0",
     "xml2js": "^0.6.2"
   }
